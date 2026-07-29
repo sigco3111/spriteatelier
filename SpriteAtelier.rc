@@ -1,0 +1,759 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#ifndef APSTUDIO_INVOKED
+#include "targetver.h"
+#endif
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 한국어 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+#ifdef _WIN32
+LANGUAGE LANG_KOREAN, SUBLANG_DEFAULT
+#pragma code_page(949)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#ifndef APSTUDIO_INVOKED\r\n"
+    "#include ""targetver.h""\r\n"
+    "#endif\r\n"
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)\r\n"
+    "LANGUAGE 18, 1\r\n"
+    "#pragma code_page(949)\r\n"
+    "#include ""res\\SpriteAtelier.rc2""  // Microsoft Visual C++ 이외의 다른 도구에서 편집한 리소스입니다.\r\n"
+    "#include ""l.KOR\\afxres.rc""          // 표준 구성 요소입니다.\r\n"
+    "#if !defined(_AFXDLL)\r\n"
+    "#include ""l.KOR\\afxprint.rc""                // 인쇄 미리 보기 리소스\r\n"
+    "#include ""l.KOR\\afxribbon.rc""               // MFC 리본 및 컨트롤 막대 리소스\r\n"
+    "#endif\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\SpriteAtelier.ico"
+IDR_SpriteAtelierTYPE   ICON                    "res\\SpriteAtelierDoc.ico"
+IDI_ICON_RECT           ICON                    "res\\icon1.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME           BITMAP                  "res\\Toolbar.bmp"
+IDR_MAINFRAME_256       BITMAP                  "res\\Toolbar256.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR  16, 16
+BEGIN
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+END
+
+IDR_MAINFRAME_256 TOOLBAR  16, 16
+BEGIN
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU 
+BEGIN
+    POPUP "파일(&F)"
+    BEGIN
+        MENUITEM "새로 만들기(&N)\tCtrl+N",          ID_FILE_NEW
+        MENUITEM "열기(&O)...\tCtrl+O",           ID_FILE_OPEN
+        MENUITEM "저장(&S)\tCtrl+S",              ID_FILE_SAVE
+        MENUITEM "다른 이름으로 저장(&A)...",           ID_FILE_SAVE_AS
+        MENUITEM SEPARATOR
+        MENUITEM "Export SAB",                  ID_Export_SAB
+        MENUITEM "Export Image List",           ID_EXPORT_IMGLIST
+        MENUITEM SEPARATOR
+        MENUITEM "최근에 사용한 파일",                  ID_FILE_MRU_FILE1, GRAYED
+        MENUITEM SEPARATOR
+        MENUITEM "끝내기(&X)",                     ID_APP_EXIT
+    END
+    POPUP "보기(&V)"
+    BEGIN
+        POPUP "도구 모음 및 도킹 창(&T)"
+        BEGIN
+            MENUITEM "<자리 표시자>",                    ID_VIEW_TOOLBAR
+        END
+        MENUITEM "상태 표시줄(&S)",                  ID_VIEW_STATUS_BAR
+        POPUP "응용 프로그램 모양(&A)"
+        BEGIN
+            MENUITEM "Windows 2000(&2)",            ID_VIEW_APPLOOK_WIN_2000
+            MENUITEM "Office XP(&X)",               ID_VIEW_APPLOOK_OFF_XP
+            MENUITEM "Windows XP(&W)",              ID_VIEW_APPLOOK_WIN_XP
+            MENUITEM "Office 2003(&3)",             ID_VIEW_APPLOOK_OFF_2003
+            MENUITEM "Visual Studio.NET 2005(&5)",  ID_VIEW_APPLOOK_VS_2005
+            POPUP "Office 2007(&7)"
+            BEGIN
+                MENUITEM "파랑 스타일(&B)",                  ID_VIEW_APPLOOK_OFF_2007_BLUE
+                MENUITEM "검정 스타일(&L)",                  ID_VIEW_APPLOOK_OFF_2007_BLACK
+                MENUITEM "은색 스타일(&S)",                  ID_VIEW_APPLOOK_OFF_2007_SILVER
+                MENUITEM "바다색 스타일(&A)",                 ID_VIEW_APPLOOK_OFF_2007_AQUA
+            END
+        END
+    END
+    POPUP "도움말(&H)"
+    BEGIN
+        MENUITEM "SpriteAtelier 정보(&A)...",     ID_APP_ABOUT
+    END
+END
+
+IDR_POPUP_EDIT MENU 
+BEGIN
+    POPUP "편집"
+    BEGIN
+        MENUITEM "잘라내기(&T)\tCtrl+X",            ID_EDIT_CUT
+        MENUITEM "복사(&C)\tCtrl+C",              ID_EDIT_COPY
+        MENUITEM "붙여넣기(&P)\tCtrl+V",            ID_EDIT_PASTE
+    END
+END
+
+IDR_THEME_MENU MENU 
+BEGIN
+    MENUITEM "Office 2007(파랑 스타일)(&B)",     ID_VIEW_APPLOOK_OFF_2007_BLUE
+    MENUITEM "Office 2007(검정 스타일)(&L)",     ID_VIEW_APPLOOK_OFF_2007_BLACK
+    MENUITEM "Office 2007(은색 스타일)(&S)",     ID_VIEW_APPLOOK_OFF_2007_SILVER
+    MENUITEM "Office 2007(바다색 스타일)(&A)",    ID_VIEW_APPLOOK_OFF_2007_AQUA
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS 
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 170, 62
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "SpriteAtelier 정보"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,14,14,20,20
+    LTEXT           "SpriteAtelier, 버전 1.0.1",IDC_STATIC,42,14,114,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2009",IDC_STATIC,42,26,114,8
+    DEFPUSHBUTTON   "확인",IDOK,113,41,50,14,WS_GROUP
+END
+
+IDD_IMAGEFORMVIEW DIALOGEX 0, 0, 84, 454
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    CONTROL         "",IDC_LIST_IMAGE,"SysListView32",LVS_SHOWSELALWAYS | LVS_AUTOARRANGE | WS_BORDER | WS_TABSTOP,7,18,70,240,WS_EX_ACCEPTFILES | WS_EX_TRANSPARENT
+    CONTROL         "IMAGE",IDC_RADIO_IMAGE,"Button",BS_AUTORADIOBUTTON | WS_GROUP,15,291,54,11
+    CONTROL         "RECT",IDC_RADIO_RECT,"Button",BS_AUTORADIOBUTTON,15,305,54,11
+    PUSHBUTTON      "추가...",IDC_BUTTON_ADD_OBJ,12,339,60,14
+    PUSHBUTTON      "삭제",IDC_BUTTON_DEL,12,357,60,14
+    PUSHBUTTON      "이름 변경",IDC_BUTTON_RENAME,12,377,60,14
+    PUSHBUTTON      "초기화",IDC_BUTTON_INIT,12,397,60,14
+    LTEXT           "이미지폼",IDC_STATIC,7,7,70,8
+    GROUPBOX        "Object",IDC_STATIC,7,275,70,53
+    PUSHBUTTON      "DX ReSize",IDC_BUTTON_DX_RESIZR,12,430,60,14
+END
+
+IDD_SPRITEFORMVIEW DIALOGEX 0, 0, 135, 262
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    LTEXT           "스프라이트 폼",IDC_STATIC,7,7,73,8
+    CONTROL         "",IDC_LIST_SPRITE,"SysListView32",LVS_SHOWSELALWAYS | LVS_AUTOARRANGE | WS_BORDER | WS_TABSTOP,7,17,70,238
+    PUSHBUTTON      "속성",IDC_BUTTON_ATTRIBUTE,83,19,45,17
+    PUSHBUTTON      "삭제",IDC_BUTTON_DEL,83,41,45,17
+    PUSHBUTTON      "Show/Hide",IDC_BUTTON_SH,83,107,45,17
+    PUSHBUTTON      "▲",IDC_BUTTON_SPR_UP,83,63,45,17
+    PUSHBUTTON      "▼",IDC_BUTTON_SPR_DOWN,83,85,45,17
+END
+
+IDD_FRAMEFORMVIEW DIALOGEX 0, 0, 135, 183
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    LTEXT           "프레임폼",IDC_STATIC,7,7,35,8
+    CONTROL         "",IDC_LIST_FRAME,"SysListView32",LVS_SMALLICON | LVS_SHOWSELALWAYS | LVS_AUTOARRANGE | WS_BORDER | WS_TABSTOP,7,17,70,159,WS_EX_TRANSPARENT
+    PUSHBUTTON      "프레임 추가",IDC_BUTTON_ADD,84,17,45,17
+    PUSHBUTTON      "프레임 삭제",IDC_BUTTON_DEL,84,38,45,17
+    PUSHBUTTON      "복사",IDC_BUTTON_COPY,84,102,45,17
+    PUSHBUTTON      "▲",IDC_BUTTON_UP,84,59,45,17
+    PUSHBUTTON      "▼",IDC_BUTTON_DOWN,84,80,45,17
+END
+
+IDD_INFOFORMVIEW DIALOGEX 0, 0, 371, 184
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_CHILD
+FONT 9, "MS Shell Dlg", 0, 0, 0x0
+BEGIN
+    PUSHBUTTON      "■",IDC_BUTTON_STOP,239,7,22,15
+    PUSHBUTTON      "▶",IDC_BUTTON_PLAY,268,7,22,15
+    EDITTEXT        IDC_EDIT_FPS,305,7,30,15,ES_AUTOHSCROLL
+    LTEXT           "컨트롤 && 정보창",IDC_STATIC,7,7,62,8
+    GROUPBOX        "Frame Info",IDC_STATIC,117,31,103,64
+    GROUPBOX        "Image Info",IDC_STATIC,7,30,103,110
+    GROUPBOX        "Sprite Info",IDC_STATIC,227,30,125,64
+    LTEXT           "FPS",IDC_STATIC,341,12,21,9
+    CONTROL         "ColorKey On",IDC_CHK_COLORKEY,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,175,12,56,8
+    LTEXT           "Select : ",IDC_STATIC_IMG_SELECT,15,45,88,10
+    LTEXT           "Width : ",IDC_STATIC_IMG_WIDTH,15,61,88,10
+    LTEXT           "Height : ",IDC_STATIC_IMG_HEIGHT,15,77,88,10
+    LTEXT           "Total Image : ",IDC_STATIC_IMG_TOTAL,15,93,88,10
+    LTEXT           "Select : ",IDC_STATIC_FRM_SELECT,125,45,88,10
+    LTEXT           "Total Frame : ",IDC_STATIC_FRM_TOTAL,125,61,88,10
+    LTEXT           "Sprite/Frame : ",IDC_STATIC_SPR_TOTAL,125,77,88,10
+    LTEXT           "Select : ",IDC_STATIC_SPT_SELECT,237,45,88,10
+    LTEXT           "State : ",IDC_STATIC_SPT_STATE,237,61,88,10
+    LTEXT           "X : ",IDC_STATIC_SPT_X,237,77,47,10
+    LTEXT           "Y : ",IDC_STATIC_SPT_Y,298,77,47,10
+    GROUPBOX        "Draw Type :",IDC_STATIC_DRAW_TYPE,117,97,235,43
+    LTEXT           "",IDC_STATIC_DRAW_STATE,130,113,205,21
+    LTEXT           "Screen Zoom : ",IDC_STATIC,253,146,51,13
+    EDITTEXT        IDC_EDIT_SCR_ZOOM,305,145,30,12,ES_AUTOHSCROLL
+    LTEXT           "%",IDC_STATIC,339,146,10,10
+    LTEXT           "DX RGB :",IDC_STATIC,10,161,33,8
+    CONTROL         "Guide Line On",IDC_CHK_GUIDE_LINE,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,90,146,74,7
+    EDITTEXT        IDC_EDIT_DX_R,43,161,22,11,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DX_G,68,161,22,11,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DX_B,93,161,22,11,ES_AUTOHSCROLL
+    LTEXT           "Guide Space :",IDC_STATIC,11,145,45,10
+    EDITTEXT        IDC_EDIT_GUIDE_SPACE,57,145,22,11,ES_AUTOHSCROLL
+END
+
+IDD_DLG_INPUT_STR DIALOGEX 0, 0, 274, 28
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "문자열 입력"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,163,7,50,14
+    PUSHBUTTON      "취소",IDCANCEL,217,7,50,14
+    EDITTEXT        IDC_EDIT1,7,7,151,14,ES_AUTOHSCROLL
+END
+
+IDD_DLG_FRAME DIALOGEX 0, 0, 269, 154
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "프레임속성"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,159,133,50,14
+    PUSHBUTTON      "취소",IDCANCEL,212,133,50,14
+    EDITTEXT        IDC_EDIT_MX,32,22,31,13,ES_AUTOHSCROLL
+    LTEXT           "X :",IDC_STATIC,19,23,10,13
+    EDITTEXT        IDC_EDIT_MY,82,22,31,13,ES_AUTOHSCROLL
+    LTEXT           "Y :",IDC_STATIC,69,23,10,13
+    GROUPBOX        "이동",IDC_STATIC,7,7,122,41
+    EDITTEXT        IDC_EDIT_AX,165,22,31,13,ES_AUTOHSCROLL
+    LTEXT           "X :",IDC_STATIC,151,23,11,13
+    EDITTEXT        IDC_EDIT_AY,215,22,31,13,ES_AUTOHSCROLL
+    LTEXT           "Y :",IDC_STATIC,202,23,10,13
+    GROUPBOX        "앵커",IDC_STATIC,140,7,122,41
+    EDITTEXT        IDC_EDIT_CX,35,70,31,13,ES_AUTOHSCROLL
+    LTEXT           "X :",IDC_STATIC,22,72,9,13
+    EDITTEXT        IDC_EDIT_CY,85,70,31,13,ES_AUTOHSCROLL
+    LTEXT           "Y :",IDC_STATIC,72,72,11,13
+    GROUPBOX        "충돌영역",IDC_STATIC,7,55,255,41
+    LTEXT           "가로 :",IDC_STATIC,123,72,22,13
+    EDITTEXT        IDC_EDIT_CW,148,70,31,13,ES_AUTOHSCROLL
+    LTEXT           "세로 :",IDC_STATIC,185,72,22,13
+    EDITTEXT        IDC_EDIT_CH,210,70,31,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_PARM,59,121,31,13,ES_AUTOHSCROLL
+    LTEXT           "Parameter :",IDC_STATIC,17,122,38,13
+    GROUPBOX        "기타",IDC_STATIC,7,105,147,41
+    CONTROL         "Loop",IDC_CHECK_LOOP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,101,123,46,10
+END
+
+IDD_DLG_RECT DIALOGEX 0, 0, 267, 119
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "RECT 속성 변경"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Draw Rect",IDC_RADIO_DRAWRECT,"Button",BS_AUTORADIOBUTTON | WS_GROUP,19,26,66,10
+    CONTROL         "Fill Rect",IDC_RADIO_FILLRECT,"Button",BS_AUTORADIOBUTTON,19,38,66,10
+    CONTROL         "Fill Rect Alpha",IDC_RADIO_FILLRECTEX,"Button",BS_AUTORADIOBUTTON,19,50,66,10
+    CONTROL         "Invert Rect",IDC_RADIO_INVERTRECT,"Button",BS_AUTORADIOBUTTON,19,62,66,10
+    CONTROL         "Blur",IDC_RADIO_Blur,"Button",BS_AUTORADIOBUTTON,19,74,66,10
+    CONTROL         "Gradient",IDC_RADIO_GRADIENT,"Button",BS_AUTORADIOBUTTON,19,86,66,10
+    EDITTEXT        IDC_EDIT_X,142,7,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_Y,184,6,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_W,142,24,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_H,184,24,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_SR,142,41,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_SG,184,41,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_SB,227,41,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ER,142,57,22,12,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_EDIT_EG,184,57,22,12,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_EDIT_EB,227,57,22,12,ES_AUTOHSCROLL | WS_DISABLED
+    EDITTEXT        IDC_EDIT_ALPHA,238,7,22,12,ES_AUTOHSCROLL | WS_DISABLED
+    DEFPUSHBUTTON   "확인",IDOK,145,98,50,14
+    PUSHBUTTON      "취소",IDCANCEL,210,98,50,14
+    GROUPBOX        "Type",IDC_STATIC,7,7,88,105
+    LTEXT           "X : ",IDC_STATIC,126,7,11,12
+    LTEXT           "Y : ",IDC_STATIC,169,6,11,12
+    LTEXT           "W : ",IDC_STATIC,126,24,11,12
+    LTEXT           "H : ",IDC_STATIC,169,23,11,12
+    LTEXT           "R : ",IDC_STATIC,126,41,11,12
+    LTEXT           "G : ",IDC_STATIC,169,41,11,12
+    LTEXT           "B : ",IDC_STATIC,213,41,11,12
+    LTEXT           "Alpha : ",IDC_STATIC,212,7,23,12
+    LTEXT           "R : ",IDC_STATIC,126,57,11,12
+    LTEXT           "G : ",IDC_STATIC,169,57,11,12
+    LTEXT           "B : ",IDC_STATIC,213,57,11,12
+    RTEXT           "Start",IDC_STATIC,102,41,20,8
+    RTEXT           "End",IDC_STATIC,102,57,20,8
+    CONTROL         "Gradient W/H",IDC_CHK_GRADIENT,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,193,74,65,8
+END
+
+IDD_DLG_IMAGE DIALOGEX 0, 0, 398, 236
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "IMGAE 속성 변경"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    CONTROL         "Default",IDC_RADIO_DEFAULT,"Button",BS_AUTORADIOBUTTON | WS_GROUP,14,19,41,12
+    CONTROL         "Clip",IDC_RADIO_CLIP,"Button",BS_AUTORADIOBUTTON,14,33,41,12
+    CONTROL         "확대 / 축소",IDC_RADIO_ZOOM,"Button",BS_AUTORADIOBUTTON,17,69,54,13
+    CONTROL         "FLIP",IDC_RADIO_FLIP,"Button",BS_AUTORADIOBUTTON,17,84,57,13
+    CONTROL         "회전 (0, 0)",IDC_RADIO_ROTATE,"Button",BS_AUTORADIOBUTTON,17,102,62,13
+    CONTROL         "회전 (Center)",IDC_RADIO_ROTATE_C,"Button",BS_AUTORADIOBUTTON,17,120,62,13
+    CONTROL         "Refraction",IDC_RADIO_REF,"Button",BS_AUTORADIOBUTTON,17,162,58,11
+    CONTROL         "Blend Mode",IDC_RADIO_BLEND,"Button",BS_AUTORADIOBUTTON,17,178,58,11
+    CONTROL         "Raster Mode",IDC_RADIO_RASTER,"Button",BS_AUTORADIOBUTTON,17,194,58,11
+    CONTROL         "Gray",IDC_RADIO_Gray,"Button",BS_AUTORADIOBUTTON,195,69,62,10
+    CONTROL         "One Color : ",IDC_RADIO_ONECOLOR,"Button",BS_AUTORADIOBUTTON,195,83,55,10
+    CONTROL         "Mosaic :",IDC_RADIO_MOSAIC,"Button",BS_AUTORADIOBUTTON,195,98,48,10
+    CONTROL         "Brightness : ",IDC_RADIO_BRIGHTNESS,"Button",BS_AUTORADIOBUTTON,195,112,51,10
+    CONTROL         "Dithering : ",IDC_RADIO_RD,"Button",BS_AUTORADIOBUTTON,195,126,55,10
+    CONTROL         "Invert",IDC_RADIO_INVERT,"Button",BS_AUTORADIOBUTTON,195,138,55,10
+    CONTROL         "Blur",IDC_RADIO_Blur,"Button",BS_AUTORADIOBUTTON,195,150,55,10
+    EDITTEXT        IDC_EDIT_MX,104,26,31,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_MY,154,26,31,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CLIP_CX,223,25,27,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CLIP_CY,266,25,27,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CLIP_CW,311,25,27,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_CLIP_CH,355,25,27,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ZOOM_W,90,69,27,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ZOOM_H,134,69,27,13,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_FLIP,90,85,74,12,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ROTATE,89,102,27,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_C_ROTATE,90,119,27,13,ES_AUTOHSCROLL
+    COMBOBOX        IDC_COMBO_BLEND,78,177,92,12,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_RASTER,78,193,92,12,CBS_DROPDOWN | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_APA,137,212,31,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_OR,263,81,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_OG,305,81,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_OB,349,81,22,12,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_MOSAIC,263,96,31,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_BRIGHTNESS,263,110,31,13,ES_AUTOHSCROLL
+    CONTROL         "Color",IDC_CHECK_RD,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,263,127,33,10
+    DEFPUSHBUTTON   "확인",IDOK,288,215,50,14
+    PUSHBUTTON      "취소",IDCANCEL,341,215,50,14
+    LTEXT           "X :",IDC_STATIC,91,27,9,13
+    LTEXT           "Y :",IDC_STATIC,141,27,10,13
+    GROUPBOX        "이동",IDC_STATIC,83,7,111,43
+    GROUPBOX        "Clip",IDC_STATIC,205,7,186,43
+    GROUPBOX        "일반",IDC_STATIC,7,7,65,43
+    LTEXT           "X :",IDC_STATIC,212,27,10,13
+    LTEXT           "Y :",IDC_STATIC,255,27,10,13
+    LTEXT           "W :",IDC_STATIC,298,27,11,13
+    LTEXT           "H :",IDC_STATIC,343,27,11,13
+    GROUPBOX        "Matrix",IDC_STATIC,7,55,170,83
+    LTEXT           "W :",IDC_STATIC,77,71,11,13
+    LTEXT           "H :",IDC_STATIC,121,71,11,13
+    LTEXT           "x 10˚",IDC_STATIC,123,104,18,13
+    LTEXT           "x 10˚",IDC_STATIC,124,121,18,13
+    GROUPBOX        "Distort",IDC_STATIC,187,55,204,112
+    LTEXT           "R",IDC_STATIC,253,83,8,12
+    LTEXT           "G ",IDC_STATIC,295,83,8,12
+    LTEXT           "B",IDC_STATIC,339,83,8,12
+    LTEXT           "-255 ~ 255",IDC_STATIC,303,111,40,10
+    GROUPBOX        "Blending",IDC_STATIC,7,146,170,83
+    LTEXT           "ALPHA :",IDC_STATIC,105,214,29,13
+    EDITTEXT        IDC_EDIT_REFRACTION,78,162,31,13,ES_AUTOHSCROLL
+    PUSHBUTTON      "새로고침",IDC_BUTTON_REFLASH,342,174,49,14
+END
+
+IDD_DLG_DX_SIZE DIALOGEX 0, 0, 276, 31
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "확인",IDOK,165,7,50,14
+    PUSHBUTTON      "취소",IDCANCEL,219,7,50,14
+    LTEXT           "가로x세로 : ",IDC_STATIC,7,9,43,15
+    LTEXT           "X",IDC_STATIC,101,9,8,12
+    EDITTEXT        IDC_EDIT_DX_X,55,7,41,13,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_DX_Y,111,7,41,13,ES_AUTOHSCROLL
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041203b5"
+        BEGIN
+            VALUE "CompanyName", "TODO: <회사 이름>"
+            VALUE "FileDescription", "TODO: <파일 설명>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "SpriteAtelier.exe"
+            VALUE "LegalCopyright", "TODO: (c) <회사 이름>.  All rights reserved."
+            VALUE "OriginalFilename", "SpriteAtelier.exe"
+            VALUE "ProductName", "TODO: <제품 이름>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x412, 949
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 163
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 55
+    END
+
+    IDD_IMAGEFORMVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 77
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 447
+    END
+
+    IDD_SPRITEFORMVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 128
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 255
+    END
+
+    IDD_FRAMEFORMVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 129
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 176
+    END
+
+    IDD_INFOFORMVIEW, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 364
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 177
+    END
+
+    IDD_DLG_INPUT_STR, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 267
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 21
+    END
+
+    IDD_DLG_FRAME, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 262
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 147
+    END
+
+    IDD_DLG_RECT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 260
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 112
+    END
+
+    IDD_DLG_IMAGE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 391
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 229
+    END
+
+    IDD_DLG_DX_SIZE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 269
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 24
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDP_OLE_INIT_FAILED     "OLE를 초기화할 수 없습니다. OLE 라이브러리 버전이 올바른지 확인하십시오."
+END
+
+STRINGTABLE 
+BEGIN
+    IDR_MAINFRAME           "SpriteAtelier\n\nSpriteAtelier\n\n\nSpriteAtelier.Document\nSpriteAtelier.Document"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "SpriteAtelier"
+    AFX_IDS_IDLEMESSAGE     "준비"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_FILE_NEW             "새 문서를 만듭니다.\n새로 만들기"
+    ID_FILE_OPEN            "기존 문서를 엽니다.\n열기"
+    ID_FILE_CLOSE           "활성 문서를 닫습니다.\n닫기"
+    ID_FILE_SAVE            "활성 문서를 저장합니다.\n저장"
+    ID_FILE_SAVE_AS         "활성 문서를 새 이름으로 저장합니다.\n다른 이름으로 저장"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_APP_ABOUT            "프로그램 정보, 버전 번호, 저작권을 표시합니다.\n정보"
+    ID_APP_EXIT             "문서를 저장할지를 묻고 응용 프로그램을 끝냅니다.\n끝내기"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_FILE_MRU_FILE1       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE2       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE3       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE4       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE5       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE6       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE7       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE8       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE9       "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE10      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE11      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE12      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE13      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE14      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE15      "현재 문서를 엽니다."
+    ID_FILE_MRU_FILE16      "현재 문서를 엽니다."
+END
+
+STRINGTABLE 
+BEGIN
+    ID_NEXT_PANE            "다음 창으로 전환합니다.\n다음 창"
+    ID_PREV_PANE            "이전 창으로 전환합니다.\n이전 창"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_WINDOW_SPLIT         "활성 창을 여러 개의 창으로 분할합니다.\n분할"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_EDIT_CLEAR           "선택 영역을 지웁니다.\n지우기"
+    ID_EDIT_CLEAR_ALL       "모두 지웁니다.\n모두 지우기"
+    ID_EDIT_COPY            "선택 영역을 복사하여 클립보드에 넣습니다.\n복사"
+    ID_EDIT_CUT             "선택 영역을 잘라내어 클립보드에 넣습니다.\n잘라내기"
+    ID_EDIT_FIND            "지정한 텍스트를 찾습니다.\n찾기"
+    ID_EDIT_PASTE           "클립보드 내용을 삽입합니다.\n붙여넣기"
+    ID_EDIT_REPEAT          "마지막 작업을 반복합니다.\n반복"
+    ID_EDIT_REPLACE         "특정 텍스트를 다른 텍스트로 바꿉니다.\n바꾸기"
+    ID_EDIT_SELECT_ALL      "전체 문서를 선택합니다.\n모두 선택"
+    ID_EDIT_UNDO            "마지막 작업 실행을 취소합니다.\n실행 취소"
+    ID_EDIT_REDO            "이전에 실행 취소된 작업을 다시 실행합니다.\n다시 실행"
+END
+
+STRINGTABLE 
+BEGIN
+    ID_VIEW_STATUS_BAR      "상태 표시줄을 표시하거나 숨깁니다.\n상태 표시줄 설정/해제"
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_SCSIZE          "창 크기를 변경합니다."
+    AFX_IDS_SCMOVE          "창 위치를 변경합니다."
+    AFX_IDS_SCMINIMIZE      "창을 아이콘으로 축소합니다."
+    AFX_IDS_SCMAXIMIZE      "창을 전체 화면 크기로 확대합니다."
+    AFX_IDS_SCNEXTWINDOW    "다음 문서 창으로 전환합니다."
+    AFX_IDS_SCPREVWINDOW    "이전 문서 창으로 전환합니다."
+    AFX_IDS_SCCLOSE         "문서를 저장할 것인지 확인하고 활성 창을 닫습니다."
+END
+
+STRINGTABLE 
+BEGIN
+    AFX_IDS_SCRESTORE       "창을 보통 크기로 복원합니다."
+    AFX_IDS_SCTASKLIST      "작업 목록을 활성화합니다."
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_STATUS_PANE1        "창 1"
+    IDS_STATUS_PANE2        "창 2"
+    IDS_TOOLBAR_STANDARD    "표준"
+    IDS_TOOLBAR_CUSTOMIZE   "사용자 지정..."
+END
+
+STRINGTABLE 
+BEGIN
+    IDS_EDIT_MENU           "편집"
+END
+
+#endif    // 한국어 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_KOR)
+LANGUAGE 18, 1
+#pragma code_page(949)
+#include "res\SpriteAtelier.rc2"  // Microsoft Visual C++ 이외의 다른 도구에서 편집한 리소스입니다.
+#include "l.KOR\afxres.rc"          // 표준 구성 요소입니다.
+#if !defined(_AFXDLL)
+#include "l.KOR\afxprint.rc"                // 인쇄 미리 보기 리소스
+#include "l.KOR\afxribbon.rc"               // MFC 리본 및 컨트롤 막대 리소스
+#endif
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

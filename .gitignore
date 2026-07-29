@@ -1,0 +1,48 @@
+# ============================================================
+#  SpriteAtelier — 레거시 백업용 .gitignore (2026-07-30)
+#  Visual C++ 6 / 2005 + WIPI 빌드 산출물 무시
+#  ※ FreeImage.dll, MC_Game*.exe, *.lib 등 라이브러리 산출물은
+#    의도된 배포물이므로 절대 무시하지 않는다.
+# ============================================================
+
+# --- Visual Studio 사용자 옵션 (.user는 두 명이 협업했던 흔적, 신규는 무시) ---
+*.user
+*.suo
+
+# --- 빌드 산출물 디렉터리 (Win32 Debug / Release) ---
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+[Bb]uild[Ll]og.*
+
+# --- 솔루션 워크스페이스 잡 (VC 6 / 2005) ---
+*.ncb
+*.opt
+*.plg
+*.aps
+*.pdb
+*.exp
+*.ilk
+*.dep
+*.idb
+*.[Dd]ebug
+
+# --- WIPI / 휴대 게임 빌드 잡 ---
+*.xwp
+*.xww
+
+# --- 백업본 / 임시 파일 ---
+*사본*
+*.tmp
+*.orig
+*.rej
+*~
+*.swp
+.DS_Store
+
+# --- macOS / IDE ---
+.DS_Store
+.idea/
+.vscode/

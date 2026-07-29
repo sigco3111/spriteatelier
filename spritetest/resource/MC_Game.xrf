@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<RESOURCE VERSION="1.0">
+	<KOR>
+		<TOKEN i_CNT="0" i_MAXCNT="0"/>
+		<IMAGE i_CNT="30" i_MAXCNT="30">
+			<IMG1 i_ID="1" NAME="0.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\0.png</IMG1>
+			<IMG2 i_ID="2" NAME="1.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\1.png</IMG2>
+			<IMG3 i_ID="3" NAME="10.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\10.png</IMG3>
+			<IMG4 i_ID="4" NAME="11.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\11.png</IMG4>
+			<IMG5 i_ID="5" NAME="12.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\12.png</IMG5>
+			<IMG6 i_ID="6" NAME="13.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\13.png</IMG6>
+			<IMG7 i_ID="7" NAME="14.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\14.png</IMG7>
+			<IMG8 i_ID="8" NAME="15.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\15.png</IMG8>
+			<IMG9 i_ID="9" NAME="16.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\16.png</IMG9>
+			<IMG10 i_ID="10" NAME="17.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\17.png</IMG10>
+			<IMG11 i_ID="11" NAME="18.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\18.png</IMG11>
+			<IMG12 i_ID="12" NAME="19.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\19.png</IMG12>
+			<IMG13 i_ID="13" NAME="2.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\2.png</IMG13>
+			<IMG14 i_ID="14" NAME="20.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\20.png</IMG14>
+			<IMG15 i_ID="15" NAME="21.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\21.png</IMG15>
+			<IMG16 i_ID="16" NAME="22.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\22.png</IMG16>
+			<IMG17 i_ID="17" NAME="23.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\23.png</IMG17>
+			<IMG18 i_ID="18" NAME="24.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\24.png</IMG18>
+			<IMG19 i_ID="19" NAME="25.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\25.png</IMG19>
+			<IMG20 i_ID="20" NAME="26.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\26.png</IMG20>
+			<IMG21 i_ID="21" NAME="27.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\27.png</IMG21>
+			<IMG22 i_ID="22" NAME="3.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\3.png</IMG22>
+			<IMG23 i_ID="23" NAME="4.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\4.png</IMG23>
+			<IMG24 i_ID="24" NAME="5.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\5.png</IMG24>
+			<IMG25 i_ID="25" NAME="6.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\6.png</IMG25>
+			<IMG26 i_ID="26" NAME="7.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\7.png</IMG26>
+			<IMG27 i_ID="27" NAME="8.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\8.png</IMG27>
+			<IMG28 i_ID="28" NAME="9.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\9.png</IMG28>
+			<IMG29 i_ID="29" NAME="ColorKey.png">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\ColorKey.png</IMG29>
+			<IMG30 i_ID="30" NAME="test.sab">C:\SDK\SKT\Clet12\Projects\SpriteTest\resource\test.sab</IMG30>
+		</IMAGE>
+		<ANI i_CNT="0" i_MAXCNT="0"/>
+	</KOR>
+</RESOURCE>
